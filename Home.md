@@ -53,7 +53,7 @@ docker run -it --rm --net host \
   -e AWS_ACCESS_KEY_ID \
   -e AWS_REGION \
   -e AWS_SECRET_ACCESS_KEY \
-  -e DELAYD2_QUEUE_NAME=nabeken-delayd-target1 \
+  -e DELAYD2_QUEUE_NAME \
   -e DELAYD2_REGION=$AWS_REGION \
   -e DELAYD2_TARGET_QUEUE_NAME \
   nabeken/delayd2:latest bench send -n 100 -d 0

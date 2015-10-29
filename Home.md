@@ -58,3 +58,10 @@ docker run -it --rm --net host \
   -e DELAYD2_TARGET_QUEUE_NAME \
   nabeken/delayd2:latest bench send -n 100 -d 0
 ```
+
+## Prepare database
+
+```sh
+docker run -it --net host postgres:9.4 \
+  psql -U delayd2 -h 127.0.0.1 delayd2
+```

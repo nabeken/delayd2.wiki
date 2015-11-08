@@ -46,7 +46,7 @@ export DELAYD2_QUEUE_NAME=
 export DELAYD2_TARGET_QUEUE_NAME=
 ```
 
-Launch the server:
+Launch the client:
 
 ```
 docker run -it --rm --net host \

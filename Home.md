@@ -59,6 +59,14 @@ docker run -it --rm --net host \
   nabeken/delayd2:latest bench send -n 100 -d 0
 ```
 
+## Stopping container
+
+Please use `-t` option with `docker stop`:
+
+```sh
+docker stop -t 600 delayd2
+```
+
 ## Prepare database
 
 ```sh

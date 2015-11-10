@@ -26,7 +26,7 @@ docker run -d --name delayd2 --net host \
   -e DELAYD2_NUM_RELAY_FACTOR=10 \
   -e DELAYD2_QUEUE_NAME \
   -e DELAYD2_SHUTDOWN_DURATION=600 \
-  nabeken/delayd2:latest server && docker logs -f delayd2
+  nabeken/delayd2:latest server -pprof && docker logs -f delayd2
 ```
 
 ## delayd2 bench send
